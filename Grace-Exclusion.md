@@ -12,6 +12,7 @@ In the pop-up window there will be a list of all credentials (these need not be 
 
 1. Login as a hospital administrator having proper permission for the Grace period settings.
 
+
 2. Go to Settings  > Hospital Settings > Grace Period
 
 3. Set the Grace period Option 1 or Option 2. You will see the link ‘Affected Credentials and Policies’ aligned with grace period field as shown below.
