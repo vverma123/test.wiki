@@ -12,6 +12,7 @@ In the pop-up window there will be a list of all credentials (these need not be 
 
 1. Login as a hospital administrator having proper permission for the Grace period settings.
 
+[[/images/grace1.png|Agrace1]]
 
 2. Go to Settings  > Hospital Settings > Grace Period
 
